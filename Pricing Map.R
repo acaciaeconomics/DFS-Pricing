@@ -193,7 +193,7 @@ dat_all = dat_all %>%
   #https://www.momo.ng/frequently-asked-questions/
   add_row(country = "Nigeria", fsp_type = "Mobile Money", transaction_type = "P2P On-Us Transfer",
         value_min = 0, provider = "MoMoPSB", value_max = Inf, fee = 0,exchange_rate = 1375.48) %>%  #exchange rate as at 04/05/2026 :https://www.oanda.com/currency-converter/en/?from=USD&to=NGN&amount=1
-  add_row(country = "Nigeria", fsp_type = "Mo", transaction_type = "P2P On-Us Transfer",
+  add_row(country = "Nigeria", fsp_type = "Mobile Money", transaction_type = "P2P On-Us Transfer",
           value_min = 0, provider = "MoMoPSB", value_max = Inf, fee = 10,exchange_rate = 1375.48) %>% 
 
   #https://www.opaycheckout.com/pricing.html
@@ -455,6 +455,8 @@ add_row(country = "Zambia", fsp_type = "Mobile Money", transaction_type = "P2P O
   #https://www.stanbicbank.co.zm/static_file/Zambia/filedownloads/SBZ_Tarrif_Guide_2025.pdf
   add_row(country = "Zambia", fsp_type = "Mobile Banking", transaction_type = "P2P On-Us Transfer", 
           value_min = 0, provider = "Zanaco", value_max = Inf, fee = 0.00, exchange_rate = 18.82) %>% 
+  add_row(country = "Zambia", fsp_type = "Mobile Banking", transaction_type = "P2P Off-Us Transfer", 
+          value_min = 0, provider = "Zanaco", value_max = Inf, fee = 10.00, exchange_rate = 18.82) %>% 
   add_row(country = "Zambia", fsp_type = "Mobile Banking", transaction_type = "Bank To Wallet", 
           value_min = 0, provider = "Zanaco", value_max = Inf, fee = 12, exchange_rate = 18.82) %>%
   #-------------------------------------------------------------------------------------------------
@@ -1185,23 +1187,8 @@ cost_func = function(usd, dat, transaction, group){
   
 }
 
-usd=10; dat= dat_all; transaction = "P2P Off-Us Transfer"; group = "Mobile Banking"
-#Debug check 
-#filter out appropriate bands
-dat = dat %>% 
-  filter(transaction_type == transaction,
-         fsp_type == group,
-         value_min_usd <= usd,
-         value_max_usd >= usd) %>% 
-  mutate(fee_usd = ifelse(fee_pct>0,usd*fee_pct,fee_usd)) %>% 
-  group_by(country) 
-
-# %>% 
-#   summarise(avg_fee_usd = mean(fee_usd)) %>% 
-#   ungroup() %>% 
-#   mutate(fee_is = paste0("USD:",usd))
-
-
+#Write raw data to file
+write.csv(dat_all, file = "Pricing_data.csv")
 
 plot_map = function(usd, dat , 
                     transaction,
