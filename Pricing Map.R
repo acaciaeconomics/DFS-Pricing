@@ -10,7 +10,6 @@ library(sf)
 library(rnaturalearth)
 library(stringr)
 library(priceR)
-
 options(scipen = 999)
 #-------------------------------------------------------------------------------
 #
@@ -32,16 +31,24 @@ dat_all = dfs_pricing_clean %>%
   filter(
     !(country %in% c("Myanmar","Colombia","India","Mali","Sierra Leone","Paraguay")), #Paraguay data seems to contain errors
          !if_any(c(value_max,value_min,fee), ~ .x<0),
-    !(country == "Ghana" & provider == "absa bank ghana") #Datapoint has an error  entry. 
+    !(country == "Ghana" & provider == "absa bank ghana"), #Datapoint has an error  entry. 
+    !(provider == "nmb bank" & transaction_type == "wallet to bank") #This data point appears to be innacurate
     
          ) %>%  #Change p2p on-net trafs etc to on us off us etc
   mutate(country = ifelse(country == "Cote D'ivoire", "Ivory Coast", country),
          ipa_data = 1,
          pct_excess = 0,
          transaction_type = str_to_title(transaction_type),
+         
+         #Some errors
+         transaction_type = ifelse(transaction_type == "Wallet To Bank" & provider == "awash bank", "Bank To Wallet", transaction_type),
+         fee_pct = ifelse(fee_pct<0, 0, fee_pct),
+         transaction_type = ifelse(provider == 't-kash (telcom)' & transaction_type == "Bank To Wallet", "Wallet To Bank", transaction_type), 
+         
+         #Final cleaning
          transaction_type = ifelse(transaction_type=="P2p On-Network Transfer", "P2P On-Us Transfer", transaction_type),
          transaction_type = ifelse(transaction_type=="P2p Off-Network Transfer", "P2P Off-Us Transfer", transaction_type),
-         fee_pct = fee_pct/100)#We work with decimal rather than % for the remainder of this workbook
+         fee_pct = fee_pct/100) #We work with decimal rather than % for the remainder of this workbook
 
 
 #-------------------------------------------------------------------------------
@@ -103,6 +110,8 @@ dat_all = dat_all %>%
           value_min = 2000001, provider = "MTN", value_max = 5000000, fee = 3020, exchange_rate = 1461) %>%
   add_row(country = "Rwanda", fsp_type = "Mobile Money", transaction_type = "P2P Off-Us Transfer",
           value_min = 5000001, provider = "MTN", value_max = 10000000, fee = NA, exchange_rate = 1461) %>% 
+
+  
   
   #https://bk.rw/about/bk-tariffs
   add_row(country = "Rwanda", fsp_type = "Mobile Banking", transaction_type = "P2P Off-Us Transfer",
@@ -165,6 +174,65 @@ dat_all = dat_all %>%
           value_min = 1000001, provider = "Airtel", value_max = 1500000, fee = 12000, exchange_rate = 1461) %>% 
   add_row(country = "Rwanda", fsp_type = "Mobile Banking", transaction_type = "Bank To Wallet",
           value_min = 1500001, provider = "Airtel", value_max = 2000000, fee = 15000, exchange_rate = 1461) %>%
+  
+  
+  #-------------------------------------------------------------------------------------------------
+  #Malawi
+  #P2P Off-Us Transfer (Off-net)
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P Off-Us Transfer",
+          value_min = 100, provider = "Airtel", value_max = 999, fee = 215, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P Off-Us Transfer",
+          value_min = 1000, provider = "Airtel", value_max = 2499, fee = 265, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P Off-Us Transfer",
+          value_min = 2500, provider = "Airtel", value_max = 4999, fee = 365, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P Off-Us Transfer",
+          value_min = 5000, provider = "Airtel", value_max = 9999, fee = 565, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P Off-Us Transfer",
+          value_min = 10000, provider = "Airtel", value_max = 19999, fee = 915, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P Off-Us Transfer",
+          value_min = 20000, provider = "Airtel", value_max = 29999, fee = 1265, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P Off-Us Transfer",
+          value_min = 30000, provider = "Airtel", value_max = 49999, fee = 1765, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P Off-Us Transfer",
+          value_min = 50000, provider = "Airtel", value_max = 99999, fee = 2765, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P Off-Us Transfer",
+          value_min = 100000, provider = "Airtel", value_max = 199999, fee = 4165, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P Off-Us Transfer",
+          value_min = 200000, provider = "Airtel", value_max = 399999, fee = 6865, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P Off-Us Transfer",
+          value_min = 400000, provider = "Airtel", value_max = 750000, fee = 11665, exchange_rate = 1737) %>%
+  
+  
+  #P2P On-Us Transfer (On-net)
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P On-Us Transfer",
+          value_min = 100, provider = "Airtel", value_max = 999, fee = 10, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P On-Us Transfer",
+          value_min = 1000, provider = "Airtel", value_max = 2499, fee = 20, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P On-Us Transfer",
+          value_min = 2500, provider = "Airtel", value_max = 4999, fee = 40, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P On-Us Transfer",
+          value_min = 5000, provider = "Airtel", value_max = 9999, fee = 70, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P On-Us Transfer",
+          value_min = 10000, provider = "Airtel", value_max = 19999, fee = 140, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P On-Us Transfer",
+          value_min = 20000, provider = "Airtel", value_max = 29999, fee = 230, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P On-Us Transfer",
+          value_min = 30000, provider = "Airtel", value_max = 49999, fee = 300, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P On-Us Transfer",
+          value_min = 50000, provider = "Airtel", value_max = 99999, fee = 450, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P On-Us Transfer",
+          value_min = 100000, provider = "Airtel", value_max = 199999, fee = 600, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P On-Us Transfer",
+          value_min = 200000, provider = "Airtel", value_max = 399999, fee = 800, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "P2P On-Us Transfer",
+          value_min = 400000, provider = "Airtel", value_max = 750000, fee = 1000, exchange_rate = 1737) %>%
+  
+  
+  # Wallet to Bank / Bank Transfer
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "Wallet to Bank",
+          value_min = 100, provider = "Airtel", value_max = 750000, fee = 162.50, fee_pct = 0.02, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "Agent to Bank",
+          value_min = 100, provider = "Airtel", value_max = 750000, fee = 0, fee_pct = 0.0075, exchange_rate = 1737) %>%
   
   #-------------------------------------------------------------------------------------------------
   #Paraguay
