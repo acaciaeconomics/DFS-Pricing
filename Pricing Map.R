@@ -175,7 +175,6 @@ dat_all = dat_all %>%
   add_row(country = "Rwanda", fsp_type = "Mobile Banking", transaction_type = "Bank To Wallet",
           value_min = 1500001, provider = "Airtel", value_max = 2000000, fee = 15000, exchange_rate = 1461) %>%
   
-  
   #-------------------------------------------------------------------------------------------------
   #Malawi
   #P2P Off-Us Transfer (Off-net)
@@ -233,6 +232,17 @@ dat_all = dat_all %>%
           value_min = 100, provider = "Airtel", value_max = 750000, fee = 162.50, fee_pct = 0.02, exchange_rate = 1737) %>%
   add_row(country = "Malawi", fsp_type = "Mobile Money", transaction_type = "Agent to Bank",
           value_min = 100, provider = "Airtel", value_max = 750000, fee = 0, fee_pct = 0.0075, exchange_rate = 1737) %>%
+  
+  
+  
+  #Mobile banking
+  
+  add_row(country = "Malawi", fsp_type = "Mobile Banking", transaction_type = "P2P On-Us Transfer",
+          value_min = 100, provider = "Standard Bank", value_max = Inf, fee = 0, exchange_rate = 1737) %>%
+  add_row(country = "Malawi", fsp_type = "Mobile Banking", transaction_type = "P2P Off-Us Transfer",
+          value_min = 100, provider = "Standard Bank", value_max = Inf, fee = 840, exchange_rate = 1737) %>%
+  
+  
   
   #-------------------------------------------------------------------------------------------------
   #Paraguay
