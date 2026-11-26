@@ -365,8 +365,8 @@ dat_all = dat_all %>%
   add_row(country = "Ghana", fsp_type = "Mobile Banking", transaction_type = "P2P Off-Us Transfer", 
           value_min = 20001, provider = "ABsa", value_max = Inf, fee = 50, exchange_rate = 11.20) %>% # Inter account transfers 
   
-  #Mobile Money MTN
-  #https://yen.com.gh/107671-mtn-mobile-money-charges-momo-withdrawal-transfer-costs.html
+  #Mobile Money MTN: FLAGGED cant find reference
+  #https://yen.com.gh/107671-mtn-mobile-money-charges-momo-withdrawal-transfer-costs.html 
 
     add_row(country = "Ghana", fsp_type = "Mobile Money", transaction_type = "P2P On-Us Transfer", 
             value_min = 0, provider = "MTN", value_max = 100, tax_pct = 1,fee = 0) %>%
@@ -1290,7 +1290,7 @@ unique(world$avg_fee_usd)
 #plot
 ggplot(data = world) +
   # color = "gray90" gives the countries a very faint border
-  geom_sf(aes(fill = avg_fee_usd), color = "black", size = 0.1) + 
+  geom_sf(aes(fill = avg_fee_usd), color = "gray90", size = 0.1) + 
   
   # na.value = "white" makes countries with no data invisible against the background
   scale_fill_viridis_c(name = legend_title, na.value = "white") + 
