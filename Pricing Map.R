@@ -366,7 +366,8 @@ dat_all = dat_all %>%
           value_min = 20001, provider = "ABsa", value_max = Inf, fee = 50, exchange_rate = 11.20) %>% # Inter account transfers 
   
   #Mobile Money MTN
-  #https://mtn4186.zendesk.com/hc/en-us/articles/5350280502674-What-is-the-rate-of-the-E-Levy#:~:text=NB%3A%20P2P%20transfers%20of%20up,upgrade%20my%20MoMo%20wallet%20limit%3F
+  #https://yen.com.gh/107671-mtn-mobile-money-charges-momo-withdrawal-transfer-costs.html
+
     add_row(country = "Ghana", fsp_type = "Mobile Money", transaction_type = "P2P On-Us Transfer", 
             value_min = 0, provider = "MTN", value_max = 100, tax_pct = 1,fee = 0) %>%
     add_row(country = "Ghana", fsp_type = "Mobile Money", transaction_type = "P2P On-Us Transfer", 
@@ -664,6 +665,7 @@ add_row(country = "Zambia", fsp_type = "Mobile Money", transaction_type = "P2P O
           value_min = 0, provider = "BCA", value_max = Inf, fee = 0,exchange_rate =17407.6 ) %>% 
 
   #https://bri.co.id/en/fees-and-rates
+   #https://bri.co.id/documents/20123/0/RIPLAY+PERSONAL+BRImo.pdf/f54d50e9-872c-73bc-1757-740fb6035857?t=1740155914494
   add_row(country = "Indonesia", fsp_type = "Mobile Banking", transaction_type = "P2P Off-Us Transfer", 
           value_min = 0, provider = "BRI", value_max = Inf, fee = 2500,exchange_rate =17407.6 ) %>% 
   add_row(country = "Indonesia", fsp_type = "Mobile Banking", transaction_type = "P2P On-Us Transfer", 

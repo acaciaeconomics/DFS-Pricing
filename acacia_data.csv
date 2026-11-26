@@ -1,0 +1,87 @@
+country,fsp_type,provider,transaction_type,value_min_ipa,value_max_ipa,fee_ipa,fee_pct_ipa,tax_ipa,tax_pct_ipa,value_min_acacia,value_max_acacia,fee_acacia,fee_pct_acacia,tax_acacia,tax_pct_acacia,band,Comments
+bangladesh,mobile money,nagad,p2p on-network transfer,10,50000,0,0,-99,-99,0,Inf,5,NA,NA,NA,1,Our protocol indicates that promotional rates on first transaction is free. https://nagad.com.bd/en/services?service=send-money
+ethiopia,mobile banking,awash bank,bank to wallet,0,5000,2,0,-99,-99,0,5000,5,NA,NA,NA,1,"We see you followed the ""Proposed Tariff"" whereas we followed the ""Existing Tariff"". Did you receive confirmation that ""Proposed Tariff is approved? https://awashbank.com/tarrifs/"
+ethiopia,mobile banking,awash bank,bank to wallet,5001,15000,5,0,-99,-99,5001,10000,10,NA,NA,NA,2,"We see you followed the ""Proposed Tariff"" whereas we followed the ""Existing Tariff"". Did you receive confirmation that ""Proposed Tariff is approved? https://awashbank.com/tarrifs/"
+ethiopia,mobile banking,awash bank,bank to wallet,15000,Inf,10,0,-99,-99,10001,50000,15,NA,NA,NA,3,"We see you followed the ""Proposed Tariff"" whereas we followed the ""Existing Tariff"". Did you receive confirmation that ""Proposed Tariff is approved? https://awashbank.com/tarrifs/"
+ethiopia,mobile banking,awash bank,p2p off-network transfer,0,Inf,-66,-66,-99,-99,0,Inf,0,0.002,NA,NA,1,"Value says ""As per Ethswitch pricing +0.2%"" . We will check this internally and reflect the update in the next round. "
+ethiopia,mobile banking,awash bank,p2p on-network transfer,0,10000,1,0,-99,-99,1,1000,1,NA,NA,NA,1,"We see you followed the ""Proposed Tariff"" whereas we followed the ""Existing Tariff"". Did you receive confirmation that ""Proposed Tariff is approved? https://awashbank.com/tarrifs/"
+ethiopia,mobile banking,awash bank,p2p on-network transfer,10001,50000,3,0,-99,-99,1001,5000,2,NA,NA,NA,2,"We see you followed the ""Proposed Tariff"" whereas we followed the ""Existing Tariff"". Did you receive confirmation that ""Proposed Tariff is approved? https://awashbank.com/tarrifs/"
+ethiopia,mobile banking,awash bank,p2p on-network transfer,50001,100000,5,0,-99,-99,5001,10000,3,NA,NA,NA,3,"We see you followed the ""Proposed Tariff"" whereas we followed the ""Existing Tariff"". Did you receive confirmation that ""Proposed Tariff is approved? https://awashbank.com/tarrifs/"
+ethiopia,mobile banking,awash bank,p2p on-network transfer,100000,Inf,15,0,-99,-99,10001,50000,4,NA,NA,NA,4,"We see you followed the ""Proposed Tariff"" whereas we followed the ""Existing Tariff"". Did you receive confirmation that ""Proposed Tariff is approved? https://awashbank.com/tarrifs/"
+ghana,mobile money,mtn,p2p off-network transfer,-99,-99,-99,-99,-99,-99,0,Inf,NA,0.0075,NA,1,1,No fee seen in the website. https://mtn.com.gh/momo/ Do you have another reference?
+ghana,mobile money,mtn,p2p on-network transfer,-99,-99,-99,-99,-99,-99,0,100,0,NA,NA,1,1,No fee seen in the website. https://mtn.com.gh/momo/ Do you have another reference?
+indonesia,mobile banking,bri,p2p off-network transfer,-99,250000000,-99,-99,-99,-99,0,Inf,2500,NA,NA,NA,1,No fee seen in the website. https://bri.co.id/web/guest/en/fees-and-rates Do you have another reference?
+indonesia,mobile banking,bri,p2p on-network transfer,10000000,200000000,-99,-99,-99,-99,0,Inf,0,NA,NA,NA,1,No fee seen in the website. https://bri.co.id/web/guest/en/fees-and-rates Do you have another reference?
+indonesia,mobile money,gopay,p2p on-network transfer,-99,-99,0,0,-99,-99,0,Inf,5,NA,NA,NA,1,"Website says ""Transfer anywhere, instantly & free 100x/month"". https://gopay.co.id/transfer. Do you have a reference for your fee?"
+kenya,mobile banking,equity bank,p2p off-network transfer,-99,-99,500,0,-99,-99,0,1000,0,NA,NA,NA,1,"We updated our provider list last May 2026, and don't collect information from this provider anymore."
+kenya,mobile banking,equity bank,p2p on-network transfer,-99,-99,0,0,-99,-99,0,Inf,0,NA,NA,NA,1,
+kenya,mobile banking,kcb bank,p2p off-network transfer,1,1000,0,0,0,15,1,1000,0,NA,NA,NA,1,
+kenya,mobile banking,kcb bank,p2p off-network transfer,1001,5000,34.5,0,0,15,1001,5000,34.5,NA,NA,NA,2,
+kenya,mobile banking,kcb bank,p2p off-network transfer,5001,10000,46,0,0,15,5001,10000,46,NA,NA,NA,3,
+kenya,mobile banking,kcb bank,p2p off-network transfer,10001,50000,60.6,0,0,15,10001,50000,60.6,NA,NA,NA,4,
+kenya,mobile banking,kcb bank,p2p off-network transfer,50001,100000,92,0,0,15,50001,100000,92,NA,NA,NA,5,
+kenya,mobile banking,kcb bank,p2p off-network transfer,100001,200000,115,0,0,15,100001,200000,115,NA,NA,NA,6,
+kenya,mobile banking,kcb bank,p2p off-network transfer,200001,999999,230,0,0,15,200001,999999,230,NA,NA,NA,7,
+kenya,mobile banking,kcb bank,p2p on-network transfer,-99,-99,34.5,0,0,15,0,Inf,34.5,NA,NA,NA,1,
+nigeria,mobile banking,access bank,bank to wallet,-99,-99,-99,-99,-99,-99,0,5000,10,NA,NA,NA,1,We use this link: https://www.accessbankplc.com/Rates-Guide/index.html. Which service do you correspond this with?
+nigeria,mobile banking,access bank,p2p off-network transfer,0,5000,10,0,0,7.5,0,5000,10,NA,NA,NA,1,
+nigeria,mobile banking,access bank,p2p off-network transfer,5001,50000,25,0,0,7.5,5001,50000,25,NA,NA,NA,2,
+nigeria,mobile banking,access bank,p2p off-network transfer,50001,Inf,50,0,0,7.5,50001,Inf,50,NA,NA,NA,3,
+nigeria,mobile banking,access bank,p2p on-network transfer,-99,-99,0,0,-99,-99,0,Inf,0,NA,NA,NA,1,
+pakistan,mobile money,jazz,p2p on-network transfer,-99,-99,-66,-66,-99,-99,1,Inf,0,NA,NA,NA,1,"In our latest round, we updated this to fee 0. Source: https://www.accessbankplc.com/Rates-Guide/index.html"
+pakistan,mobile money,jazz,wallet to bank,-99,-99,0,0,-99,-99,1,50000,0,NA,NA,NA,1,
+pakistan,mobile money,upaisa,p2p off-network transfer,1,1000,35,0,-99,-99,1,25000,0,NA,NA,NA,1,"I see that you got it from ""From Mobile Account/U Bank ATMs/U Bank Branches"" whereas we got it from OTC which is closer to a P2P-to-unregistered transaction. We will discuss this internally, and reflect the update in the next round."
+pakistan,mobile money,upaisa,p2p on-network transfer,1,50000,0,0,-99,-99,1,50000,0,NA,NA,NA,1,
+pakistan,mobile money,upaisa,wallet to bank,1,25000,0,0,-99,-99,1,25000,0,NA,NA,NA,1,
+pakistan,mobile money,upaisa,wallet to bank,25000,Inf,0,0.1,-99,-99,25001,Inf,0,0.001,NA,NA,2,Our fee_pct is in percentage terms so I believe this is consistent.
+paraguay,mobile money,tigo money,p2p on-network transfer,-99,-99,0,0,-99,-99,0,Inf,0,NA,NA,NA,1,
+philippines,mobile banking,bdo,p2p off-network transfer,100,50000,10,0,-99,-99,0,Inf,10,NA,NA,NA,1,
+philippines,mobile banking,bdo,p2p on-network transfer,1,500000,0,0,-99,-99,0,Inf,0,NA,NA,NA,1,
+tanzania,mobile money,airtel,p2p off-network transfer,100,999,10,0,0,0,100,999,10,NA,NA,NA,1,
+tanzania,mobile money,airtel,p2p off-network transfer,1000,1999,45,0,0,0,1000,1999,45,NA,NA,NA,2,
+tanzania,mobile money,airtel,p2p off-network transfer,2000,2999,45,0,0,0,2000,2999,45,NA,NA,NA,3,
+tanzania,mobile money,airtel,p2p off-network transfer,3000,3999,90,0,0,0,3000,3999,90,NA,NA,NA,4,
+tanzania,mobile money,airtel,p2p off-network transfer,4000,4999,90,0,0,0,4000,4999,90,NA,NA,NA,5,
+tanzania,mobile money,airtel,p2p off-network transfer,5000,6999,180,0,0,0,5000,6999,180,NA,NA,NA,6,
+tanzania,mobile money,airtel,p2p off-network transfer,7000,9999,180,0,0,0,7000,9999,180,NA,NA,NA,7,
+tanzania,mobile money,airtel,p2p off-network transfer,10000,14999,495,0,0,0,10000,14999,495,NA,NA,NA,8,
+tanzania,mobile money,airtel,p2p off-network transfer,15000,19999,495,0,0,0,15000,19999,495,NA,NA,NA,9,
+tanzania,mobile money,airtel,p2p off-network transfer,20000,29999,540,0,0,0,20000,29999,540,NA,NA,NA,10,
+tanzania,mobile money,airtel,p2p off-network transfer,30000,39999,612,0,0,0,30000,39999,612,NA,NA,NA,11,
+tanzania,mobile money,airtel,p2p off-network transfer,40000,49999,675,0,0,0,40000,49999,675,NA,NA,NA,12,
+tanzania,mobile money,airtel,p2p off-network transfer,50000,99999,1125,0,0,0,50000,99999,1125,NA,NA,NA,13,
+tanzania,mobile money,airtel,p2p off-network transfer,100000,199999,1440,0,0,0,100000,199999,1440,NA,NA,NA,14,
+tanzania,mobile money,airtel,p2p off-network transfer,200000,299999,1710,0,0,0,200000,299999,1710,NA,NA,NA,15,
+tanzania,mobile money,airtel,p2p off-network transfer,300000,399999,2070,0,0,0,300000,399999,2070,NA,NA,NA,16,
+tanzania,mobile money,airtel,p2p off-network transfer,400000,499999,2250,0,0,0,400000,499999,2250,NA,NA,NA,17,
+tanzania,mobile money,airtel,p2p off-network transfer,500000,599999,2880,0,0,0,500000,599999,2880,NA,NA,NA,18,
+tanzania,mobile money,airtel,p2p off-network transfer,600000,699999,3870,0,0,0,600000,699999,3870,NA,NA,NA,19,
+tanzania,mobile money,airtel,p2p off-network transfer,700000,799999,3870,0,0,0,700000,799999,3870,NA,NA,NA,20,
+tanzania,mobile money,airtel,p2p off-network transfer,800000,899999,3870,0,0,0,800000,899999,3870,NA,NA,NA,21,
+tanzania,mobile money,airtel,p2p off-network transfer,900000,1000000,5400,0,0,0,900000,1000000,5400,NA,NA,NA,22,
+tanzania,mobile money,airtel,p2p off-network transfer,1000001,3000000,5400,0,0,0,1000001,3000000,5400,NA,NA,NA,23,
+tanzania,mobile money,airtel,p2p off-network transfer,3000001,5000000,5400,0,0,0,3000001,5000000,5400,NA,NA,NA,24,
+tanzania,mobile money,airtel,p2p on-network transfer,100,999,10,0,0,0,100,999,10,NA,NA,NA,1,
+tanzania,mobile money,airtel,p2p on-network transfer,1000,1999,25,0,0,0,1000,1999,25,NA,NA,NA,2,
+tanzania,mobile money,airtel,p2p on-network transfer,2000,2999,25,0,0,0,2000,2999,25,NA,NA,NA,3,
+tanzania,mobile money,airtel,p2p on-network transfer,3000,3999,40,0,0,0,3000,3999,40,NA,NA,NA,4,
+tanzania,mobile money,airtel,p2p on-network transfer,4000,4999,50,0,0,0,4000,4999,50,NA,NA,NA,5,
+tanzania,mobile money,airtel,p2p on-network transfer,5000,6999,120,0,0,0,5000,6999,120,NA,NA,NA,6,
+tanzania,mobile money,airtel,p2p on-network transfer,7000,9999,140,0,0,0,7000,9999,140,NA,NA,NA,7,
+tanzania,mobile money,airtel,p2p on-network transfer,10000,14999,325,0,0,0,10000,14999,325,NA,NA,NA,8,
+tanzania,mobile money,airtel,p2p on-network transfer,15000,19999,350,0,0,0,15000,19999,350,NA,NA,NA,9,
+tanzania,mobile money,airtel,p2p on-network transfer,20000,29999,360,0,0,0,20000,29999,360,NA,NA,NA,10,
+tanzania,mobile money,airtel,p2p on-network transfer,30000,39999,375,0,0,0,30000,39999,375,NA,NA,NA,11,
+tanzania,mobile money,airtel,p2p on-network transfer,40000,49999,380,0,0,0,40000,49999,380,NA,NA,NA,12,
+tanzania,mobile money,airtel,p2p on-network transfer,50000,99999,675,0,0,0,50000,99999,675,NA,NA,NA,13,
+tanzania,mobile money,airtel,p2p on-network transfer,100000,199999,940,0,0,0,100000,199999,940,NA,NA,NA,14,
+tanzania,mobile money,airtel,p2p on-network transfer,200000,299999,1200,0,0,0,200000,299999,1200,NA,NA,NA,15,
+tanzania,mobile money,airtel,p2p on-network transfer,300000,399999,1450,0,0,0,300000,399999,1450,NA,NA,NA,16,
+tanzania,mobile money,airtel,p2p on-network transfer,400000,499999,1450,0,0,0,400000,499999,1450,NA,NA,NA,17,
+tanzania,mobile money,airtel,p2p on-network transfer,500000,599999,2100,0,0,0,500000,599999,2100,NA,NA,NA,18,
+tanzania,mobile money,airtel,p2p on-network transfer,600000,699999,3100,0,0,0,600000,699999,3100,NA,NA,NA,19,
+tanzania,mobile money,airtel,p2p on-network transfer,700000,799999,3100,0,0,0,700000,799999,3100,NA,NA,NA,20,
+tanzania,mobile money,airtel,p2p on-network transfer,800000,899999,3250,0,0,0,800000,899999,3250,NA,NA,NA,21,
+tanzania,mobile money,airtel,p2p on-network transfer,900000,1000000,3300,0,0,0,900000,1000000,3300,NA,NA,NA,22,
+tanzania,mobile money,airtel,p2p on-network transfer,1000001,3000000,4000,0,0,0,1000001,3000000,4000,NA,NA,NA,23,
+tanzania,mobile money,airtel,p2p on-network transfer,3000001,5000000,4000,0,0,0,3000001,5000000,4000,NA,NA,NA,24,
