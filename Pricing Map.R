@@ -649,7 +649,7 @@ add_row(country = "Zambia", fsp_type = "Mobile Money", transaction_type = "P2P O
   #Indonesia 
   #https://gopay.co.id/transfer
   add_row(country = "Indonesia", fsp_type = "Mobile Money", transaction_type = "P2P On-Us Transfer", 
-          value_min = 0, provider = "gopay", value_max = Inf, fee = 5, exchange_rate =17407.6 ) %>%   #exchange rate as at 12/05/2025: https://www.oanda.com/currency-converter/en/?from=USD&to=IDR&amount=1
+          value_min = 0, provider = "gopay", value_max = Inf, fee = 0, exchange_rate =17407.6 ) %>%   #exchange rate as at 12/05/2025: https://www.oanda.com/currency-converter/en/?from=USD&to=IDR&amount=1
   
   #https://www.dana.id/blog/apakah-ada-biaya-bulanan-di-dana/
   add_row(country = "Indonesia", fsp_type = "Fintech", transaction_type = "P2P On-Us Transfer", 
