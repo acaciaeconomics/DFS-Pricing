@@ -952,28 +952,19 @@ add_row(country = "Tanzania", fsp_type = "Mobile Money", transaction_type = "P2P
   #https://awashbank.com/
   #exchange rate as at 14/05/2026: https://www.oanda.com/currency-converter/en/?from=USD&to=ETB&amount=1
   
-  # Awash Bank P2P On-Us Transfer (On-network)
-  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "P2P On-Us Transfer", provider = "Awash Bank", exchange_rate = 157.375, value_min = 1, value_max = 1000, fee = 1) %>%
-  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "P2P On-Us Transfer", provider = "Awash Bank", exchange_rate = 157.375, value_min = 1001, value_max = 5000, fee = 2) %>%
-  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "P2P On-Us Transfer", provider = "Awash Bank", exchange_rate = 157.375, value_min = 5001, value_max = 10000, fee = 3) %>%
-  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "P2P On-Us Transfer", provider = "Awash Bank", exchange_rate = 157.375, value_min = 10001, value_max = 50000, fee = 4) %>%
-  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "P2P On-Us Transfer", provider = "Awash Bank", exchange_rate = 157.375, value_min = 50001, value_max = 100000, fee = 6) %>%
-  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "P2P On-Us Transfer", provider = "Awash Bank", exchange_rate = 157.375, value_min = 100001, value_max = 300000, fee = 12) %>%
-  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "P2P On-Us Transfer", provider = "Awash Bank", exchange_rate = 157.375, value_min = 300001, value_max = 500000, fee = 20) %>%
-  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "P2P On-Us Transfer", provider = "Awash Bank", exchange_rate = 157.375, value_min = 500001, value_max = Inf, fee = 25) %>%
-  
+ # Awash Bank P2P On-Us Transfer (Existing Tariff)
+  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "P2P On-Us Transfer", provider = "Awash Bank", exchange_rate = 157.375, value_min = 0, value_max = 10000, fee = 1) %>%
+  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "P2P On-Us Transfer", provider = "Awash Bank", exchange_rate = 157.375, value_min = 10001, value_max = 50000, fee = 3) %>%
+  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "P2P On-Us Transfer", provider = "Awash Bank", exchange_rate = 157.375, value_min = 50001, value_max = 100000, fee = 5) %>%
+  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "P2P On-Us Transfer", provider = "Awash Bank", exchange_rate = 157.375, value_min = 100001, value_max = Inf, fee = 15) %>%
+
   # Awash Bank P2P Off-Us Transfer (Off-network - 0.2% fee)
   add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "P2P Off-Us Transfer", provider = "Awash Bank", exchange_rate = 157.375, value_min = 0, value_max = Inf, fee = 0, fee_pct = 0.002) %>%
-  
-  # Awash Bank Bank to Wallet
-  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "Bank to Wallet", provider = "Awash Bank", exchange_rate = 157.375, value_min = 0, value_max = 5000, fee = 5) %>%
-  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "Bank to Wallet", provider = "Awash Bank", exchange_rate = 157.375, value_min = 5001, value_max = 10000, fee = 10) %>%
-  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "Bank to Wallet", provider = "Awash Bank", exchange_rate = 157.375, value_min = 10001, value_max = 50000, fee = 15) %>%
-  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "Bank to Wallet", provider = "Awash Bank", exchange_rate = 157.375, value_min = 50001, value_max = 100000, fee = 20) %>%
-  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "Bank to Wallet", provider = "Awash Bank", exchange_rate = 157.375, value_min = 100001, value_max = 300000, fee = 25) %>%
-  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "Bank to Wallet", provider = "Awash Bank", exchange_rate = 157.375, value_min = 300001, value_max = 500000, fee = 35) %>%
-  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "Bank to Wallet", provider = "Awash Bank", exchange_rate = 157.375, value_min = 500001, value_max = Inf, fee = 50) %>%
-  
+
+  # Awash Bank Bank to Wallet (Existing Tariff)
+  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "Bank to Wallet", provider = "Awash Bank", exchange_rate = 157.375, value_min = 0, value_max = 5000, fee = 2) %>%
+  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "Bank to Wallet", provider = "Awash Bank", exchange_rate = 157.375, value_min = 5001, value_max = 15000, fee = 5) %>%
+  add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "Bank to Wallet", provider = "Awash Bank", exchange_rate = 157.375, value_min = 15001, value_max = Inf, fee = 10) %>%
   # Awash Bank Cash-Out (Note: Percentage row 0.35% + fixed fee tiers)
   add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "Cash-Out", provider = "Awash Bank", exchange_rate = 157.375, value_min = 0, value_max = Inf, fee = 0, fee_pct = 0.0035) %>%
   add_row(country = "Ethiopia", fsp_type = "Mobile Banking", transaction_type = "Cash-Out", provider = "Awash Bank", exchange_rate = 157.375, value_min = 25, value_max = 100, fee = 4) %>%
